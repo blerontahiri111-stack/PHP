@@ -3,7 +3,7 @@
 $host = "localhost";
 $user = "root";
 $pass = "";
-$DBname = "bleroni1";
+$DBname = "bleroni";
 
 try {
 
@@ -17,4 +17,4 @@ try {
 
 }
 
-?>  
+?>
